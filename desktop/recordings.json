@@ -1,0 +1,223 @@
+{
+  "collection": "Blanket",
+  "collection_url": "https://github.com/rafaelmardojai/blanket/blob/2eaca9ba5a1b624adf90b6ccee1008efc46f0273/SOUNDS_LICENSING.md",
+  "revision": "2eaca9ba5a1b624adf90b6ccee1008efc46f0273",
+  "recordings": [
+    {
+      "id": "rain",
+      "name": "Rain",
+      "author": "alex36917",
+      "source": "https://freesound.org/people/alex36917/sounds/524605/",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "editor": "Porrumentzio",
+      "url": "https://raw.githubusercontent.com/rafaelmardojai/blanket/2eaca9ba5a1b624adf90b6ccee1008efc46f0273/data/resources/sounds/rain.ogg",
+      "file": "audio/rain.ogg",
+      "sha256": "b84c1daf259a24283be40b7663656d17676df4eb60c1e0332820570db891848a",
+      "bytes": 3133874
+    },
+    {
+      "id": "storm",
+      "name": "Thunderstorm",
+      "author": "Kinoton",
+      "source": "https://freesound.org/people/Kinoton/sounds/393560/",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "editor": "Focus widget: transcoded Freesound preview to Ogg with a 0.35-second fade-in",
+      "url": "https://cdn.freesound.org/previews/393/393560_2247456-hq.mp3",
+      "file": "audio/storm.ogg",
+      "sha256": "29e6c49c71051f4ad53acb8b4216e638a74002627b15973fb14ace61e185378e",
+      "bytes": 4979949
+    },
+    {
+      "id": "waves",
+      "name": "Ocean waves",
+      "author": "Luftrum",
+      "source": "https://freesound.org/people/Luftrum/sounds/48412/",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "editor": "Porrumentzio",
+      "url": "https://raw.githubusercontent.com/rafaelmardojai/blanket/2eaca9ba5a1b624adf90b6ccee1008efc46f0273/data/resources/sounds/waves.ogg",
+      "file": "audio/waves.ogg",
+      "sha256": "20e1aec7c7542f71645275871650881ea33bc92bd9816b243ea920bb1daa51a0",
+      "bytes": 2765739
+    },
+    {
+      "id": "wind",
+      "name": "Wind",
+      "author": "felix.blume",
+      "source": "https://freesound.org/people/felix.blume/sounds/217506/",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "editor": "Porrumentzio",
+      "url": "https://raw.githubusercontent.com/rafaelmardojai/blanket/2eaca9ba5a1b624adf90b6ccee1008efc46f0273/data/resources/sounds/wind.ogg",
+      "file": "audio/wind.ogg",
+      "sha256": "cfdc81be69cd5f434ebfeb708bdf094725f3052d76691f550ff0e10eee3e32d2",
+      "bytes": 289537
+    },
+    {
+      "id": "birds",
+      "name": "Birdsong",
+      "author": "kvgarlic",
+      "source": "https://freesound.org/people/kvgarlic/sounds/156826/",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "editor": "Porrumentzio",
+      "url": "https://raw.githubusercontent.com/rafaelmardojai/blanket/2eaca9ba5a1b624adf90b6ccee1008efc46f0273/data/resources/sounds/birds.ogg",
+      "file": "audio/birds.ogg",
+      "sha256": "e59b19c2a377d5835d07e7ec8f8c876b9f40ae7f703738b55d616ef96a1638b2",
+      "bytes": 3063230
+    },
+    {
+      "id": "stream",
+      "name": "Flowing stream",
+      "author": "gluckose",
+      "source": "https://freesound.org/people/gluckose/sounds/333987/",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "editor": null,
+      "url": "https://raw.githubusercontent.com/rafaelmardojai/blanket/2eaca9ba5a1b624adf90b6ccee1008efc46f0273/data/resources/sounds/stream.ogg",
+      "file": "audio/stream.ogg",
+      "sha256": "ce372c5db561168636647dd7d4aac39ef1785ae5d415ad0e589186ce1b7c5796",
+      "bytes": 5025476
+    },
+    {
+      "id": "fireplace",
+      "name": "Fireplace",
+      "author": "ezwa",
+      "source": "https://soundbible.com/1543-Fireplace.html",
+      "license": "Public domain",
+      "license_url": "https://soundbible.com/1543-Fireplace.html",
+      "editor": null,
+      "url": "https://raw.githubusercontent.com/rafaelmardojai/blanket/2eaca9ba5a1b624adf90b6ccee1008efc46f0273/data/resources/sounds/fireplace.ogg",
+      "file": "audio/fireplace.ogg",
+      "sha256": "a6395379a32c2dc30dd870c4571ded4a5311435aacfe354b3a82a9b3ab98620b",
+      "bytes": 325065
+    },
+    {
+      "id": "summer-night",
+      "name": "Summer night",
+      "author": "Lisa Redfern",
+      "source": "https://soundbible.com/2083-Crickets-Chirping-At-Night.html",
+      "license": "Public domain",
+      "license_url": "https://soundbible.com/2083-Crickets-Chirping-At-Night.html",
+      "editor": null,
+      "url": "https://raw.githubusercontent.com/rafaelmardojai/blanket/2eaca9ba5a1b624adf90b6ccee1008efc46f0273/data/resources/sounds/summer-night.ogg",
+      "file": "audio/summer-night.ogg",
+      "sha256": "2eb2efb8f5c6733e74dc8546f2ecfac40407e8242a9eed96a72e0fc68790ac6f",
+      "bytes": 612962
+    }
+  ],
+  "online_tracks": [
+    {
+      "id": "freesound-457447",
+      "category": "rain",
+      "name": "Rain Sound and Rainforest.mp3",
+      "author": "INNORECORDS",
+      "source": "https://freesound.org/people/INNORECORDS/sounds/457447/",
+      "url": "https://cdn.freesound.org/previews/457/457447_9518146-hq.mp3",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "library": "Freesound preview"
+    },
+    {
+      "id": "freesound-383064",
+      "category": "rain",
+      "name": "ForestRainShower1a.mp3",
+      "author": "AlanCat",
+      "source": "https://freesound.org/people/AlanCat/sounds/383064/",
+      "url": "https://cdn.freesound.org/previews/383/383064_5486695-hq.mp3",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "library": "Freesound preview"
+    },
+    {
+      "id": "freesound-393560",
+      "category": "storm",
+      "name": "Heavy Rain, Distant Thunder",
+      "author": "Kinoton",
+      "source": "https://freesound.org/people/Kinoton/sounds/393560/",
+      "url": "https://cdn.freesound.org/previews/393/393560_2247456-hq.mp3",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "library": "Freesound preview"
+    },
+    {
+      "id": "freesound-237729",
+      "category": "storm",
+      "name": "Rain and Thunder 4",
+      "author": "FlatHill",
+      "source": "https://freesound.org/people/FlatHill/sounds/237729/",
+      "url": "https://cdn.freesound.org/previews/237/237729_3839718-hq.mp3",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "library": "Freesound preview"
+    },
+    {
+      "id": "freesound-232186",
+      "category": "waves",
+      "name": "Ocean waves mono.mp3",
+      "author": "tec_studio",
+      "source": "https://freesound.org/people/tec_studio/sounds/232186/",
+      "url": "https://cdn.freesound.org/previews/232/232186_1431924-hq.mp3",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "library": "Freesound preview"
+    },
+    {
+      "id": "freesound-861757",
+      "category": "wind",
+      "name": "Wind - Low Frequency, Warm and Strong",
+      "author": "bassimat",
+      "source": "https://freesound.org/people/bassimat/sounds/861757/",
+      "url": "https://cdn.freesound.org/previews/861/861757_15636277-hq.mp3",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "library": "Freesound preview"
+    },
+    {
+      "id": "freesound-520672",
+      "category": "birds",
+      "name": "birds.wav",
+      "author": "funzerker",
+      "source": "https://freesound.org/people/funzerker/sounds/520672/",
+      "url": "https://cdn.freesound.org/previews/520/520672_9073752-hq.mp3",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "library": "Freesound preview"
+    },
+    {
+      "id": "freesound-567730",
+      "category": "stream",
+      "name": "200620 Brook, Stream, flowing water, close, gentle, Mineral Springs Rd, Hamilton, 3pm.flac",
+      "author": "TRP",
+      "source": "https://freesound.org/people/TRP/sounds/567730/",
+      "url": "https://cdn.freesound.org/previews/567/567730_97550-hq.mp3",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "library": "Freesound preview"
+    },
+    {
+      "id": "freesound-447818",
+      "category": "fireplace",
+      "name": "Crackeling Fireplace.mp3",
+      "author": "courter",
+      "source": "https://freesound.org/people/courter/sounds/447818/",
+      "url": "https://cdn.freesound.org/previews/447/447818_1224849-hq.mp3",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "library": "Freesound preview"
+    },
+    {
+      "id": "freesound-522299",
+      "category": "summer-night",
+      "name": "Crickets At Night - Raw sound",
+      "author": "Defelozedd94",
+      "source": "https://freesound.org/people/Defelozedd94/sounds/522299/",
+      "url": "https://cdn.freesound.org/previews/522/522299_9084007-hq.mp3",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "library": "Freesound preview"
+    }
+  ]
+}
