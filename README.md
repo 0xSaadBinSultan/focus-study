@@ -29,7 +29,7 @@ Google Drive provider caching affects update speed. The app shows snapshot age a
 
 ## Development
 
-Desktop: `/usr/bin/python3 -m unittest discover -s desktop/tests -v` from the repository root with `PYTHONPATH=desktop`. GTK smoke tests use an isolated Xvfb and D-Bus session; see desktop/README.md.
+Desktop verification additionally needs `python3-openpyxl`, `xvfb` and `dbus-x11` on Debian/Ubuntu. Desktop: `/usr/bin/python3 -m unittest discover -s desktop/tests -v` from the repository root with `PYTHONPATH=desktop`. GTK smoke tests use an isolated Xvfb and D-Bus session; see desktop/README.md.
 
 Android: use JDK 21, Android SDK 35, and `cd android && ./gradlew :app:testDebugUnitTest :app:lintRelease :app:assembleRelease`. Release signing reads a private local key and is never stored in this repository; another machine produces an unsigned release until configured with its own key.
 
